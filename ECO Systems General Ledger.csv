@@ -1,4 +1,5 @@
 BaselaneId,Date,Merchant,Description,Amount,Type,Category,Sub-category,Property,Unit,Notes,IsManual,HasBankAccount
+398936275,"December 03, 2026",Netflix.com,Netflix.com,-0.29,Operating Expenses,"Phone, Cable & Internet",,88 Madison Ave,,,false,true
 317208970,"July 18, 2026",ZELLE PAYMENT FROM TIFFANY JOHNSON 30064329012,ZELLE PAYMENT FROM TIFFANY JOHNSON 30064329012,721,Revenue,Long Term Rents,,25 Circle Dr,,,false,true
 240762483,"February 09, 2026",Lyft,Lyft,-23.24,Operating Expenses,Auto & Travel,,27 Pillar Ln,,,false,true
 398915268,"December 02, 2026",Ayan Management Inc | Back Porch rebuild balance payable cleared by payment | 8143 S Sangamon St,Ayan Management Inc | Back Porch rebuild balance payable cleared by payment | 8143 S Sangamon St,1000,Operating Expenses,Repairs,,8143 S Sangamon St.,,"AOPS-ACCRUAL-CLEARING|ayan|8143 S Sangamon St|2026-11|1000.00|AOPS-AP-ACCRUAL-SETTLED-BY-PAYMENT|391344559|398279630|Clears the November 18 Ayan Management payable (391344559): paid by bank transfer 398279630 on 2026-12-02 (tag 126 capex). Non-cash; avoids counting the 1,000 twice.",true,false
